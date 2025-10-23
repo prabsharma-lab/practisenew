@@ -1,0 +1,78 @@
+body {
+  background-color: #f8f9fa;
+  color: #212529;
+  font-family: "Poppins", sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+header {
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+header h1 {
+  font-weight: 700;
+}
+header .btn-group .btn {
+  margin: 0 3px;
+}
+header #darkToggle {
+  margin-top: 10px;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+.card .card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+.card .card-body {
+  background-color: white;
+  text-align: center;
+}
+.card .card-body h5 {
+  color: #007bff;
+  font-weight: 600;
+}
+
+.dark-mode {
+  background-color: #121212;
+  color: #f8f9fa;
+}
+.dark-mode header {
+  background-color: #1e1e1e;
+}
+.dark-mode .card {
+  background-color: #1f1f1f;
+  color: #f8f9fa;
+}
+.dark-mode .card .card-body {
+  background-color: #1f1f1f;
+}
+.dark-mode .card h5 {
+  color: #198754;
+}
+.dark-mode footer {
+  background-color: #1f1f1f;
+  color: #f8f9fa;
+}
+
+footer {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 15px;
+}

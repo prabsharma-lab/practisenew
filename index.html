@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyPets Practice 2</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="css/bootstrap.css">
+
+  <!-- Your Custom Compiled CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="container my-4">
+    <div class="row align-items-center">
+      <!-- Title -->
+      <div class="col-md-4">
+        <h1 class="text-primary">My Pets</h1>
+      </div>
+
+      <!-- Buttons -->
+      <div class="col-md-4 text-center">
+        <div class="btn-group">
+          <button class="btn btn-primary">Home</button>
+          <button class="btn btn-secondary">About</button>
+        </div>
+      </div>
+
+      <!-- Search + Dark Mode -->
+      <div class="col-md-4 text-end">
+        <div class="input-group mb-2">
+          <input type="text" class="form-control" placeholder="Search...">
+          <button class="btn btn-success">Go</button>
+        </div>
+        <button id="darkToggle" class="btn btn-dark">Dark Mode 🌙</button>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- ================= ANIMALS SECTION ================= -->
+  <main class="container">
+    <h2 class="text-center text-bg-primary p-2 rounded-3 mb-4">Animals</h2>
+
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm">
+          <img src="images/cat.jpg" class="card-img-top" alt="Cat">
+          <div class="card-body">
+            <h5 class="card-title">Cute Cat</h5>
+            <p class="card-text">Loves naps and fish 🐟</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm">
+          <img src="images/penguins.jpg" class="card-img-top" alt="Penguin">
+          <div class="card-body">
+            <h5 class="card-title">Happy Penguin</h5>
+            <p class="card-text">Loves swimming ❄️</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="text-center p-3 mt-5 bg-light">
+    <p class="mb-0">© 2025 MyPets Website | Designed by Prabin Sharma 🐾</p>
+  </footer>
+
+
+  <!-- ================= JAVASCRIPT IMPORTS ================= -->
+  <!-- Bootstrap JS -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom Dark Mode Toggle -->
+  <script src="js/darkmodetoggle.js"></script>
+
+</body>
+</html>
